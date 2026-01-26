@@ -1,4 +1,4 @@
-# Manufacturing KPI Dashboard 🔧📊
+# Manufacturing KPI Dashboard
 
 **Example dashboard for Daily/Weekly Reporting & KPI presentation**
 
@@ -23,5 +23,5 @@
 > **Expected Impact**: **+3% OEE** through targeted interventions (Drilling M04: 82% success)
 
 **Łukasz Cieślak** | Data Analysis | Engineering Leadership | Project Management  
-📧 [simpleisok@outlook.com](mailto:simpleisok@outlook.com)
+ [simpleisok@outlook.com](mailto:simpleisok@outlook.com)
 
